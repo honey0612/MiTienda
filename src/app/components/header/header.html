@@ -1,0 +1,21 @@
+<header class="navbar">
+  <div class="logo">
+  <a routerLink="/"> Tienda de Zapatillas</a>
+  </div>
+  <!-- <nav class="nav-links">
+    <a href="/">Inicio</a>
+    <a href="/nosotros">Nosotros</a>
+    <a href="/productos">Productos</a>
+    <a href="/servicios">Servicios</a>
+    <a href="/contactanos">Contáctanos</a>
+  </nav> -->
+  <nav class="nav-links">
+    <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }"
+      >Inicio</a
+    >
+    <a routerLink="/nosotros" routerLinkActive="active">Nosotros</a>
+    <a routerLink="/productos" routerLinkActive="active">Productos</a>
+    <a routerLink="/servicios" routerLinkActive="active">Servicios</a>
+    <a routerLink="/contactanos" routerLinkActive="active">Contáctanos</a>
+  </nav>
+</header>

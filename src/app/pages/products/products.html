@@ -1,0 +1,8 @@
+<div class="productos-grid">
+	<div class="producto-card" *ngFor="let producto of productos">
+		<img [src]="producto.imagen" [alt]="producto.nombre" class="producto-img" />
+		<h3>{{ producto.nombre }}</h3>
+		<p>{{ producto.descripcion }}</p>
+		<span class="producto-precio">${{ producto.precio }}</span>
+	</div>
+</div>

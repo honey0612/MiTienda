@@ -1,0 +1,31 @@
+
+.services-container {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	min-height: 60vh;
+	background: linear-gradient(135deg, #1976d2 60%, #64b5f6 100%);
+	color: #fff;
+	border-radius: 16px;
+	padding: 2rem;
+	box-shadow: 0 2px 12px rgba(25, 118, 210, 0.15);
+}
+.services-img {
+	width: 160px;
+	border-radius: 12px;
+	margin-bottom: 2rem;
+	box-shadow: 0 2px 8px rgba(25, 118, 210, 0.12);
+}
+.services-list {
+	list-style: none;
+	padding: 0;
+	margin-top: 1.5rem;
+}
+.services-list li {
+	font-size: 1.1rem;
+	margin-bottom: 0.8rem;
+	background: rgba(255,255,255,0.08);
+	padding: 0.6rem 1rem;
+	border-radius: 8px;
+}

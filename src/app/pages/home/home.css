@@ -1,0 +1,28 @@
+
+.home-container {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	min-height: 70vh;
+	background: linear-gradient(135deg, #1976d2 60%, #64b5f6 100%);
+	color: #fff;
+	border-radius: 16px;
+	padding: 2rem;
+	box-shadow: 0 2px 12px rgba(25, 118, 210, 0.15);
+}
+.home-img {
+	width: 220px;
+	border-radius: 12px;
+	margin-bottom: 2rem;
+	box-shadow: 0 2px 8px rgba(25, 118, 210, 0.12);
+}
+h1 {
+	font-size: 2.5rem;
+	margin-bottom: 1rem;
+}
+p {
+	font-size: 1.2rem;
+	max-width: 600px;
+	text-align: center;
+}
